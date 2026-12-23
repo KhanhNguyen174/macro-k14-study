@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Macro K14 · Ôn tập</title>
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fbfdfd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b161d" media="(prefers-color-scheme: dark)">
+  <script>
+    // Theme before first paint (no flash). Stored choice wins over the OS setting.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('mk14macro.theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="./fonts/fonts.css">
+  <link rel="stylesheet" href="./vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/print.css" media="print">
+  <script defer src="./vendor/katex/katex.min.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5M12 6.5C14 5 17 4.5 20 5v13c-3-.5-6 0-8 1.5M12 6.5v13"/></symbol>
+      <symbol id="i-lab" viewBox="0 0 24 24"><path d="M4 20h16M6 20V9M11 20V4M16 20v-7M4 15l7-6 5 3 4-4"/></symbol>
+      <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M15 5l4 4L9 19H5v-4L15 5zM13 7l4 4"/></symbol>
+      <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 4h14v11l-5 5H5V4zM14 20v-5h5M8.5 9h7M8.5 12.5h4"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10z"/></symbol>
+      <symbol id="i-sigma" viewBox="0 0 24 24"><path d="M17 5H7l6 7-6 7h10"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-voice" viewBox="0 0 24 24"><path d="M5 5h14v10H10l-5 4V5z"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3l9-16zM12 10v4.5M12 17.2v.3"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-6.5 8 6.5M6.5 9.5V20h11V9.5"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V5h4v2M7 7l1 13h8l1-13"/></symbol>
+      <symbol id="i-ask" viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9L12 3zM18.5 16.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2z"/></symbol>
+      <symbol id="i-cards" viewBox="0 0 24 24"><rect x="4" y="7.5" width="12.5" height="12" rx="1.5"/><path d="M8 7.5V5.4c0-.8.6-1.4 1.4-1.4h9.2c.8 0 1.4.6 1.4 1.4v9.2c0 .8-.6 1.4-1.4 1.4h-2.1"/></symbol>
+      <symbol id="i-log" viewBox="0 0 24 24"><path d="M4 19.5h16M5 16l4.5-5 3.5 3 6-8M15.500 6H19v3.500"/></symbol>
+      <symbol id="mark" viewBox="0 0 32 32"><path d="M3 27C10 25 14 20 16 16S22 7 29 5" /><path d="M3 5c6 2 9 5 13 11s7 9 13 11" opacity=".38"/><circle cx="16" cy="16" r="3.4" fill="currentColor" stroke="none"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main">Bỏ qua tới nội dung</a>
+
+  <div id="unlock" class="unlock" hidden></div>
+
+  <div id="app" class="app" hidden>
+    <header class="topbar">
+      <a class="brand" href="#home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Macro K14</span></a>
+      <button class="toc-btn" id="nav-open" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true"><use href="#i-menu"/></svg><span>Mục lục</span></button>
+      <p class="crumb" id="crumb"></p>
+      <nav class="mainlinks" aria-label="Khu vực chính">
+        <a href="#labs" data-tab="labs">Lab</a>
+        <a href="#practice" data-tab="practice">Luyện bài</a>
+        <a href="#apb" data-tab="apb">Công thức</a>
+        <a href="#cards" data-tab="cards">Thẻ</a>
+        <a href="#progress" data-tab="progress">Tiến độ</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Đổi chế độ sáng/tối"><svg><use href="#i-moon"/></svg></button>
+        <button class="icon-btn" id="ask-toggle" aria-label="Ask Claude" aria-controls="drawer" aria-expanded="false" title="Ask Claude"><svg><use href="#i-ask"/></svg></button>
+        <button class="icon-btn" id="drawer-toggle" aria-label="Mở ghi chú" aria-controls="drawer" aria-expanded="false"><svg><use href="#i-note"/></svg><span class="count" id="note-count" hidden></span></button>
+      </div>
+      <div class="track" id="track" aria-hidden="true"></div>
+    </header>
+
+    <nav id="nav" class="nav" aria-label="Mục lục" hidden></nav>
+    <div class="scrim" id="scrim" hidden></div>
+
+    <main id="main" class="main" tabindex="-1"></main>
+
+    <aside id="drawer" class="drawer" aria-label="Ghi chú" hidden></aside>
+
+    <nav class="tabbar" aria-label="Điều hướng chính">
+      <a href="#ch01" data-tab="read"><svg><use href="#i-book"/></svg><span>Đọc</span></a>
+      <a href="#labs" data-tab="labs"><svg><use href="#i-lab"/></svg><span>Lab</span></a>
+      <a href="#practice" data-tab="practice"><svg><use href="#i-pencil"/></svg><span>Luyện</span></a>
+      <a href="#notes" data-tab="notes"><svg><use href="#i-note"/></svg><span>Ghi chú</span></a>
+    </nav>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript>Trang này cần JavaScript để mở nội dung.</noscript>
+</body>
+</html>

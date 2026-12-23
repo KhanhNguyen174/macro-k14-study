@@ -1,0 +1,87 @@
+/* Design tokens: a nautical chart. Deep water is the page, shallow tints are quiet surfaces,
+   buff is land (titles, cautions), magenta is what the navigator adds: actions, courses, links.
+   Dark follows the night palette of electronic charts: dim water, dim land, no pure white. */
+:root {
+  color-scheme: light;
+  --paper: #fbfdfd;          /* deep water */
+  --paper-2: #edf5f8;        /* shallow tint: quiet surfaces */
+  --sheet: #ffffff;
+  --sea-1: #dcedf4;
+  --sea-2: #bfdeea;
+  --sea-3: #97c8db;
+  --land: #f1e0ae;
+  --land-2: #e2c983;
+  --land-wash: #faf3df;
+  --land-ink: #4c3a0c;
+  --ink: #132530;
+  --ink-2: #3f535f;
+  --ink-3: #566a76;
+  --rule: #d3e1e8;
+  --rule-2: #a9c1cd;
+  --accent: #a5104f;         /* chart magenta */
+  --accent-2: #8a0b41;
+  --accent-wash: #fbe9f0;
+  --on-accent: #ffffff;
+  --link: #0b5f85;
+  --green: #12705b;
+  --green-wash: #e1f2ec;
+  --focus: #a5104f;
+  /* plot strokes */
+  --s-blue: #0a6fa3; --s-orange: #a5104f; --s-green: #177a5f; --s-ochre: #96690a; --s-ink: #132530; --s-ic: #566a76;
+  --shadow: 0 18px 44px -18px rgb(19 37 48 / .34), 0 3px 8px -3px rgb(19 37 48 / .14);
+
+  --font-read: 'Literata Variable', 'Literata', Georgia, serif;
+  --font-ui: 'Archivo Variable', 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --step--2: .75rem;
+  --step--1: .84375rem;
+  --step-0: .96875rem;
+  --read: 1.125rem;
+  --step-1: 1.25rem;
+  --step-2: 1.5rem;
+  --step-3: 2rem;
+  --step-4: 3rem;
+
+  --bar-h: 3.75rem;
+  --rail-w: 15.5rem;
+  --drawer-w: 25rem;
+  --measure: 43rem;
+  --page-w: 60rem;
+  --wide-w: 80rem;
+  --gut: clamp(1.125rem, 4vw, 3rem);
+  --radius-s: 3px;
+  --radius: 6px;
+  --radius-lg: 10px;
+  --radius-pill: 999px;
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #0b161d;
+  --paper-2: #11212b;
+  --sheet: #12222c;
+  --sea-1: #142b38;
+  --sea-2: #1a3a4b;
+  --sea-3: #245066;
+  --land: #3a3221;
+  --land-2: #5a4c2d;
+  --land-wash: #241f15;
+  --land-ink: #ecd9a6;
+  --ink: #dbe6eb;
+  --ink-2: #a9bcc6;
+  --ink-3: #8ba1ad;
+  --rule: #1f3440;
+  --rule-2: #38525f;
+  --accent: #f27aa8;
+  --accent-2: #ff97bd;
+  --accent-wash: #34182a;
+  --on-accent: #260813;
+  --link: #82c6e4;
+  --green: #6acbaa;
+  --green-wash: #12302a;
+  --focus: #f27aa8;
+  --s-blue: #5db7e0; --s-orange: #f27aa8; --s-green: #55c39d; --s-ochre: #dcb052; --s-ink: #dbe6eb; --s-ic: #a9bcc6;
+  --shadow: 0 20px 48px -16px rgb(0 0 0 / .7), 0 3px 8px -3px rgb(0 0 0 / .5);
+}
