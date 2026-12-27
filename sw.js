@@ -1,12 +1,12 @@
 // Offline shell for the published, encrypted site. Learning content is cached only
 // as content.enc; decrypted content remains in memory in the page.
-const CACHE = 'mk14macro-shell-v1';
+const CACHE = 'mk14macro-shell-v2';
 const SHELL = [
   './',
   './index.html',
   './content.enc',
   './css/base.css',
-  './css/components.css',
+  './css/components.css', './css/marker.css',
   './css/print.css',
   './css/tokens.css',
   './fonts/fonts.css',
@@ -59,7 +59,7 @@ const SHELL = [
   './js/labs/stability.js',
   './js/labs/traps.js',
   './js/labs/twoperiod.js',
-  './js/loader.js',
+  './js/loader.js', './js/marker.js',
   './js/math.js',
   './js/models/growth.js',
   './js/models/linear.js',
